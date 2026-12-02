@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30T17:48:00.468498+00:00",
+  "generated_at": "2026-12-02T00:43:03.701936+00:00",
   "years": {
     "2018": {
       "OtherSports": {
@@ -7951,12 +7951,22 @@
         },
         "2026-11-30": {
           "activity_ids": [
-            21173556612
+            21173556612,
+            21180862118
+          ],
+          "count": 2,
+          "distance": 63249.0,
+          "elevation_gain": 654.0,
+          "moving_time": 7505.0
+        },
+        "2026-12-01": {
+          "activity_ids": [
+            21187566827
           ],
           "count": 1,
-          "distance": 28925.4,
-          "elevation_gain": 527.0,
-          "moving_time": 3626.0
+          "distance": 68013.7,
+          "elevation_gain": 620.0,
+          "moving_time": 6773.0
         }
       },
       "Run": {
@@ -9063,6 +9073,24 @@
           "distance": 1300.0,
           "elevation_gain": 0.0,
           "moving_time": 1420.0
+        },
+        "2026-11-30": {
+          "activity_ids": [
+            21179453267
+          ],
+          "count": 1,
+          "distance": 1650.0,
+          "elevation_gain": 0.0,
+          "moving_time": 2196.0
+        },
+        "2026-12-01": {
+          "activity_ids": [
+            21192922833
+          ],
+          "count": 1,
+          "distance": 1200.0,
+          "elevation_gain": 0.0,
+          "moving_time": 2587.0
         }
       },
       "WeightTraining": {
@@ -9407,6 +9435,15 @@
           "distance": 0.0,
           "elevation_gain": 0.0,
           "moving_time": 3999.0
+        },
+        "2026-12-01": {
+          "activity_ids": [
+            21190389031
+          ],
+          "count": 1,
+          "distance": 0.0,
+          "elevation_gain": 0.0,
+          "moving_time": 5377.0
         }
       }
     }
