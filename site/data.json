@@ -7487,6 +7487,48 @@
       "hour": 19,
       "type": "Ride",
       "year": 2026
+    },
+    {
+      "date": "2026-12-04",
+      "hour": 6,
+      "type": "Ride",
+      "year": 2026
+    },
+    {
+      "date": "2026-12-04",
+      "hour": 7,
+      "type": "Ride",
+      "year": 2026
+    },
+    {
+      "date": "2026-12-04",
+      "hour": 14,
+      "type": "WeightTraining",
+      "year": 2026
+    },
+    {
+      "date": "2026-12-04",
+      "hour": 18,
+      "type": "Ride",
+      "year": 2026
+    },
+    {
+      "date": "2026-12-04",
+      "hour": 19,
+      "type": "Ride",
+      "year": 2026
+    },
+    {
+      "date": "2026-12-05",
+      "hour": 5,
+      "type": "OtherSports",
+      "year": 2026
+    },
+    {
+      "date": "2026-12-05",
+      "hour": 6,
+      "type": "Ride",
+      "year": 2026
     }
   ],
   "aggregates": {
@@ -12691,6 +12733,15 @@
           "distance": 0.0,
           "elevation_gain": 0.0,
           "moving_time": 900.0
+        },
+        "2026-12-05": {
+          "activity_ids": [
+            21233246559
+          ],
+          "count": 1,
+          "distance": 0.0,
+          "elevation_gain": 0.0,
+          "moving_time": 480.0
         }
       },
       "Ride": {
@@ -15486,6 +15537,27 @@
           "distance": 57406.6,
           "elevation_gain": 347.0,
           "moving_time": 5566.0
+        },
+        "2026-12-04": {
+          "activity_ids": [
+            21222752107,
+            21222988787,
+            21229496447,
+            21229609929
+          ],
+          "count": 4,
+          "distance": 101509.0,
+          "elevation_gain": 1510.0,
+          "moving_time": 11723.0
+        },
+        "2026-12-05": {
+          "activity_ids": [
+            21233549397
+          ],
+          "count": 1,
+          "distance": 35859.1,
+          "elevation_gain": 259.0,
+          "moving_time": 3771.0
         }
       },
       "Run": {
@@ -16963,11 +17035,20 @@
           "distance": 0.0,
           "elevation_gain": 0.0,
           "moving_time": 5377.0
+        },
+        "2026-12-04": {
+          "activity_ids": [
+            21227128733
+          ],
+          "count": 1,
+          "distance": 0.0,
+          "elevation_gain": 0.0,
+          "moving_time": 5152.0
         }
       }
     }
   },
-  "generated_at": "2026-12-04T06:35:12.234824+00:00",
+  "generated_at": "2026-12-05T14:54:45.417606+00:00",
   "type_meta": {
     "OtherSports": {
       "accent": "#f5c2ff",
