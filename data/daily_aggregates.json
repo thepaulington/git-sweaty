@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T14:53:24.561994+00:00",
+  "generated_at": "2026-12-07T17:54:09.539947+00:00",
   "years": {
     "2018": {
       "OtherSports": {
@@ -8027,6 +8027,26 @@
           "distance": 35859.1,
           "elevation_gain": 259.0,
           "moving_time": 3771.0
+        },
+        "2026-12-06": {
+          "activity_ids": [
+            21254319315,
+            21254437017,
+            21254674896
+          ],
+          "count": 3,
+          "distance": 36820.1,
+          "elevation_gain": 219.0,
+          "moving_time": 3348.0
+        },
+        "2026-12-07": {
+          "activity_ids": [
+            21259884471
+          ],
+          "count": 1,
+          "distance": 100171.0,
+          "elevation_gain": 309.0,
+          "moving_time": 8801.0
         }
       },
       "Run": {
@@ -9513,6 +9533,15 @@
           "distance": 0.0,
           "elevation_gain": 0.0,
           "moving_time": 5152.0
+        },
+        "2026-12-07": {
+          "activity_ids": [
+            21262667783
+          ],
+          "count": 1,
+          "distance": 0.0,
+          "elevation_gain": 0.0,
+          "moving_time": 4512.0
         }
       }
     }

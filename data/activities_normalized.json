@@ -12548,5 +12548,55 @@
     "start_date_local": "2026-12-05T06:08:19Z",
     "type": "Ride",
     "year": 2026
+  },
+  {
+    "date": "2026-12-06",
+    "distance": 12554.9,
+    "elevation_gain": 71.0,
+    "id": 21254319315,
+    "moving_time": 1253.0,
+    "start_date_local": "2026-12-06T19:50:04Z",
+    "type": "Ride",
+    "year": 2026
+  },
+  {
+    "date": "2026-12-06",
+    "distance": 8186.4,
+    "elevation_gain": 71.0,
+    "id": 21254437017,
+    "moving_time": 722.0,
+    "start_date_local": "2026-12-06T20:18:25Z",
+    "type": "Ride",
+    "year": 2026
+  },
+  {
+    "date": "2026-12-06",
+    "distance": 16078.8,
+    "elevation_gain": 77.0,
+    "id": 21254674896,
+    "moving_time": 1373.0,
+    "start_date_local": "2026-12-06T20:41:52Z",
+    "type": "Ride",
+    "year": 2026
+  },
+  {
+    "date": "2026-12-07",
+    "distance": 100171.0,
+    "elevation_gain": 309.0,
+    "id": 21259884471,
+    "moving_time": 8801.0,
+    "start_date_local": "2026-12-07T09:48:57Z",
+    "type": "Ride",
+    "year": 2026
+  },
+  {
+    "date": "2026-12-07",
+    "distance": 0.0,
+    "elevation_gain": 0.0,
+    "id": 21262667783,
+    "moving_time": 4512.0,
+    "start_date_local": "2026-12-07T15:34:46Z",
+    "type": "WeightTraining",
+    "year": 2026
   }
 ]
