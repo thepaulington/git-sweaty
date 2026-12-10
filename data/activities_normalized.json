@@ -12678,5 +12678,35 @@
     "start_date_local": "2026-12-09T19:00:01Z",
     "type": "Ride",
     "year": 2026
+  },
+  {
+    "date": "2026-12-10",
+    "distance": 100330.0,
+    "elevation_gain": 0.0,
+    "id": 21296230407,
+    "moving_time": 8883.0,
+    "start_date_local": "2026-12-10T09:27:27Z",
+    "type": "Ride",
+    "year": 2026
+  },
+  {
+    "date": "2026-12-10",
+    "distance": 0.0,
+    "elevation_gain": 0.0,
+    "id": 21297879855,
+    "moving_time": 4987.0,
+    "start_date_local": "2026-12-10T13:17:50Z",
+    "type": "WeightTraining",
+    "year": 2026
+  },
+  {
+    "date": "2026-12-10",
+    "distance": 800.0,
+    "elevation_gain": 0.0,
+    "id": 21300046294,
+    "moving_time": 802.0,
+    "start_date_local": "2026-12-10T17:40:00Z",
+    "type": "Swim",
+    "year": 2026
   }
 ]
