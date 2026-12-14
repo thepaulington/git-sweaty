@@ -12798,5 +12798,45 @@
     "start_date_local": "2026-12-13T16:54:52Z",
     "type": "Ride",
     "year": 2026
+  },
+  {
+    "date": "2026-12-14",
+    "distance": 33168.9,
+    "elevation_gain": 690.0,
+    "id": 21339362530,
+    "moving_time": 3841.0,
+    "start_date_local": "2026-12-14T07:03:18Z",
+    "type": "Ride",
+    "year": 2026
+  },
+  {
+    "date": "2026-12-14",
+    "distance": 3272.5,
+    "elevation_gain": 32.0,
+    "id": 21342232065,
+    "moving_time": 1791.0,
+    "start_date_local": "2026-12-14T13:06:26Z",
+    "type": "Run",
+    "year": 2026
+  },
+  {
+    "date": "2026-12-14",
+    "distance": 12467.9,
+    "elevation_gain": 138.0,
+    "id": 21344778992,
+    "moving_time": 1191.0,
+    "start_date_local": "2026-12-14T17:43:14Z",
+    "type": "Ride",
+    "year": 2026
+  },
+  {
+    "date": "2026-12-14",
+    "distance": 25069.8,
+    "elevation_gain": 18.0,
+    "id": 21345222431,
+    "moving_time": 2221.0,
+    "start_date_local": "2026-12-14T18:03:50Z",
+    "type": "Ride",
+    "year": 2026
   }
 ]
