@@ -7961,6 +7961,18 @@
       "hour": 6,
       "type": "Ride",
       "year": 2026
+    },
+    {
+      "date": "2026-12-26",
+      "hour": 18,
+      "type": "Run",
+      "year": 2026
+    },
+    {
+      "date": "2026-12-27",
+      "hour": 6,
+      "type": "Ride",
+      "year": 2026
     }
   ],
   "aggregates": {
@@ -16230,6 +16242,15 @@
           "distance": 36191.6,
           "elevation_gain": 410.0,
           "moving_time": 3617.0
+        },
+        "2026-12-27": {
+          "activity_ids": [
+            21481130822
+          ],
+          "count": 1,
+          "distance": 30124.3,
+          "elevation_gain": 12.0,
+          "moving_time": 2738.0
         }
       },
       "Run": {
@@ -16992,6 +17013,15 @@
           "distance": 3282.3,
           "elevation_gain": 15.0,
           "moving_time": 1779.0
+        },
+        "2026-12-26": {
+          "activity_ids": [
+            21477061965
+          ],
+          "count": 1,
+          "distance": 4183.7,
+          "elevation_gain": 34.0,
+          "moving_time": 1803.0
         }
       },
       "Swim": {
@@ -17864,7 +17894,7 @@
       }
     }
   },
-  "generated_at": "2026-12-26T12:07:42.337339+00:00",
+  "generated_at": "2026-12-27T12:22:10.016417+00:00",
   "type_meta": {
     "OtherSports": {
       "accent": "#f5c2ff",
