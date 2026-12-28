@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T12:22:09.947629+00:00",
+  "generated_at": "2026-12-28T15:07:34.017255+00:00",
   "years": {
     "2018": {
       "OtherSports": {
@@ -8270,12 +8270,22 @@
         },
         "2026-12-27": {
           "activity_ids": [
-            21481130822
+            21481130822,
+            21490166818
+          ],
+          "count": 2,
+          "distance": 100294.40000000001,
+          "elevation_gain": 1024.0,
+          "moving_time": 9877.0
+        },
+        "2026-12-28": {
+          "activity_ids": [
+            21496126075
           ],
           "count": 1,
-          "distance": 30124.3,
-          "elevation_gain": 12.0,
-          "moving_time": 2738.0
+          "distance": 100312.0,
+          "elevation_gain": 0.0,
+          "moving_time": 9166.0
         }
       },
       "Run": {
@@ -9047,6 +9057,15 @@
           "distance": 4183.7,
           "elevation_gain": 34.0,
           "moving_time": 1803.0
+        },
+        "2026-12-28": {
+          "activity_ids": [
+            21497675866
+          ],
+          "count": 1,
+          "distance": 5011.0,
+          "elevation_gain": 19.0,
+          "moving_time": 2017.0
         }
       },
       "Swim": {
