@@ -13418,5 +13418,25 @@
     "start_date_local": "2027-01-01T10:58:20Z",
     "type": "Ride",
     "year": 2027
+  },
+  {
+    "date": "2027-01-01",
+    "distance": 0.0,
+    "elevation_gain": 0.0,
+    "id": 21546440410,
+    "moving_time": 5174.0,
+    "start_date_local": "2027-01-01T14:29:29Z",
+    "type": "WeightTraining",
+    "year": 2027
+  },
+  {
+    "date": "2027-01-01",
+    "distance": 40223.4,
+    "elevation_gain": 262.0,
+    "id": 21548406762,
+    "moving_time": 4562.0,
+    "start_date_local": "2027-01-01T18:00:57Z",
+    "type": "Ride",
+    "year": 2027
   }
 ]
